@@ -20,6 +20,7 @@
         <module>auth-service</module>
         <module>event-service</module>
         <module>inventory-service</module>
+        <module>booking-service</module>
         <module>api-gateway</module>
     </modules>
 
