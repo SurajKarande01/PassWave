@@ -1,4 +1,4 @@
-# Maven
+﻿# Maven
 target/
 pom.xml.tag
 pom.xml.releaseBackup
@@ -53,6 +53,7 @@ logs/
 
 #docs
 *.md
+!README.md
 LICENSE
 
 # Spring Boot
